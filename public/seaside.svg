@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" fill="none">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#c7e0d8"/><stop offset="1" stop-color="#e8e9ce"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#8bb9ad"/><stop offset="1" stop-color="#387e76"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h1600v700H0z"/><circle cx="1180" cy="183" r="66" fill="#fff2cf" opacity=".95"/>
+<g stroke="#fffdf0" stroke-linecap="round" opacity=".5"><path d="M945 113h134m-92 14h65m228 169h168m-128 13h83" stroke-width="7"/><path d="M630 75h113m-66 13h78" stroke-width="4"/></g>
+<path d="m0 413 210-62 123 42 175-100 176 115 172-63 137 54 148-109 201 101 114-31 144 47v293H0Z" fill="#9cbeb0"/><path d="m0 443 188-25 172 41 228-84 202 94 207-73 190 61 171-47 242 34v256H0Z" fill="#79a99b"/>
+<path fill="url(#sea)" d="M0 455h1600v245H0z"/><g stroke="#e3eee0" stroke-linecap="round" opacity=".5"><path d="M966 482h199m-90 13h170m87 45h135m-622 19h188m-40 65h233M346 512h153m62 71h109m-462 49h205" stroke-width="2"/></g>
+<path d="M1600 468c-98 2-142 52-175 77s-84 39-105 66-76 66-168 89h448Z" fill="#e7d9b9"/><path d="M1600 491c-123 1-132 69-205 97s-23 49-163 112" stroke="#f8efda" stroke-width="9"/>
+<path d="m1600 566-98-21-40 35-51 11-26 46-70 24-27 39h312Z" fill="#42796b"/><path d="m1600 601-83-33-39 46-60 2-33 51-64 33h279Z" fill="#32665d"/>
+<g stroke="#2e6158" stroke-width="7" stroke-linecap="round"><path d="m1505 589 12-159m-2 29-54-31m56 47 56-39m-58 65-71-26m72 45 71-29"/></g><g fill="#487f6c"><ellipse cx="1473" cy="429" rx="33" ry="10" transform="rotate(30 1473 429)"/><ellipse cx="1546" cy="440" rx="34" ry="10" transform="rotate(-30 1546 440)"/><ellipse cx="1460" cy="475" rx="38" ry="11" transform="rotate(20 1460 475)"/><ellipse cx="1555" cy="495" rx="40" ry="11" transform="rotate(-25 1555 495)"/><ellipse cx="1517" cy="428" rx="11" ry="35"/></g>
+<g stroke="#46786b" stroke-width="2.5" stroke-linecap="round"><path d="m1110 265 10-5 10 5m170-163 9-5 9 5m-58 33 7-4 7 4"/></g>
+</svg>
